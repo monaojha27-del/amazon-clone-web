@@ -1,4 +1,4 @@
-#Amazon Clone
+## Amazon Clone
 
 This project is completely  based on HTML and CSS .
 In this project ,I improved my HTML skills by creating multiple divs , spans , a header ,a navigation bar, product sections and a footer.
